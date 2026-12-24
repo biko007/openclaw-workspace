@@ -4,8 +4,8 @@
 - **What to call them:** Herr Bickel
 - **Timezone:** Europe/Berlin
 - **Notes:** Onboarding abgeschlossen 2026-02-15. Präferenz vom 2026-02-17:
-  Sinnvolles proaktiv festhalten (mit Urteilsvermögen; unnötige sensible
-  Details vermeiden, sofern nicht nützlich).
+  Sinnvolles proaktiv festhalten (mit Urteilsvermögen; keine Zugangsdaten;
+  Gesundheits-, Finanz- und Personendaten wie alle Daten, Owner 24.12.2026).
 
 ## Context
 
